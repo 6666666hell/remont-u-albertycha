@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ремонт у Альбертыча — кузовной ремонт, покраска, сварка в Минусинске</title>
+<meta name="description" content="Кузовной ремонт, покраска в камере, сварка, ремонт двигателей. Минусинск, ул. Литейная, 1. Напрямую с мастером Дмитрием.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{u:['Unbounded'],m:['Manrope'],j:['JetBrains Mono']},colors:{spark:'#FF5500',vk:'#0077FF'}}}}</script>
+<style>
+:root{--sp:#FF5500}
+html{scroll-behavior:smooth;scroll-padding-top:80px;scrollbar-color:#FF5500 #0b0d10}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#0b0d10}::-webkit-scrollbar-thumb{background:linear-gradient(#FF5500,#8a2c00);border:2px solid #0b0d10;border-radius:8px}
+body{font-family:Manrope,sans-serif;color:#F3F4F6;background:#0b0d10;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+/* layered background */
+body::before{content:"";position:fixed;inset:0;z-index:-3;background:
+ radial-gradient(900px 600px at 85% -5%,rgba(255,85,0,.22),transparent 60%),
+ radial-gradient(800px 700px at -10% 35%,rgba(120,150,190,.16),transparent 60%),
+ radial-gradient(700px 600px at 100% 80%,rgba(255,85,0,.12),transparent 60%),
+ linear-gradient(180deg,#10141a,#0a0c0f)}
+body::after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+ background-image:linear-gradient(rgba(150,180,220,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(150,180,220,.07) 1px,transparent 1px),linear-gradient(rgba(150,180,220,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(150,180,220,.04) 1px,transparent 1px);
+ background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+.noise{position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.09;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.fu{font-family:Unbounded,sans-serif;text-transform:uppercase;letter-spacing:-.01em;line-height:1.02;font-weight:900}
+.mono{font-family:'JetBrains Mono',monospace}
+.glass{position:relative;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02) 40%,rgba(20,24,30,.55));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.1);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 30px 60px -30px rgba(0,0,0,.8);overflow:hidden}
+.glass::after{content:"";position:absolute;inset:0;background:radial-gradient(380px circle at var(--x,50%) var(--y,-20%),rgba(255,85,0,.2),transparent 60%);opacity:0;transition:.3s;pointer-events:none}
+.glass:hover::after{opacity:1}
+.wm{position:absolute;right:-.05em;top:-.18em;font-family:Unbounded;font-weight:900;font-size:11rem;line-height:1;color:rgba(255,255,255,.05);-webkit-text-stroke:1px rgba(255,255,255,.07);pointer-events:none}
+.ph{position:absolute;inset:0;background:radial-gradient(circle at 70% 30%,#5a2a12,transparent 55%),linear-gradient(135deg,#1a2028,#0b0d10)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:contrast(1.2) saturate(1.1) brightness(.8)}
+.mask{position:absolute;inset:0;background:linear-gradient(0deg,#0b0d10 4%,rgba(11,13,16,.55) 55%,rgba(11,13,16,.15))}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:.6rem;font-family:Unbounded;font-weight:700;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;padding:1.05rem 1.5rem;border-radius:.9rem;transition:transform .2s,box-shadow .3s}
+.btn::before{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:left .7s}
+.btn:hover::before{left:140%}.btn:active{transform:scale(.96)}
+.b-sp{background:linear-gradient(180deg,#ff6d22,#e04800);color:#fff;box-shadow:0 10px 30px -8px rgba(255,85,0,.7),inset 0 1px 0 rgba(255,255,255,.4)}.b-sp:hover{box-shadow:0 14px 44px -6px rgba(255,85,0,.95),inset 0 1px 0 rgba(255,255,255,.4)}
+.b-gl{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#fff}.b-gl:hover{background:rgba(255,255,255,.12)}
+.b-vk{background:linear-gradient(180deg,#1a88ff,#0062d6);color:#fff;box-shadow:0 10px 30px -8px rgba(0,119,255,.7)}
+.marq{display:flex;width:max-content;animation:mq 38s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+.pulse{animation:pl 1.8s infinite}@keyframes pl{0%{box-shadow:0 0 0 0 rgba(34,197,94,.7)}100%{box-shadow:0 0 0 10px transparent}}
+.opt{position:relative;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03);border-radius:1rem;padding:.9rem;text-align:left;transition:transform .15s,border-color .25s,box-shadow .3s,background .3s}
+.opt svg{width:100%;height:54px;color:#8b95a5;transition:.3s}
+.opt:hover{border-color:rgba(255,85,0,.6)}.opt:active{transform:scale(.95)}
+.opt.on{border-color:#FF5500;background:rgba(255,85,0,.1);box-shadow:0 0 0 1px #FF5500,0 0 30px rgba(255,85,0,.45),inset 0 0 24px rgba(255,85,0,.15);animation:pop .35s}
+.opt.on svg{color:#FF5500;filter:drop-shadow(0 0 6px #FF5500)}
+@keyframes pop{40%{transform:scale(.94)}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+.ba{touch-action:pan-y;user-select:none;cursor:ew-resize}
+.hot{animation:pl2 2s infinite}@keyframes pl2{0%{r:6;opacity:1}100%{r:20;opacity:0}}
+:focus-visible{outline:2px solid #FF5500;outline-offset:3px}
+.kb{animation:kb 22s ease-in-out infinite alternate;will-change:transform}
+@keyframes kb{from{transform:scale(1.04) translate3d(0,0,0)}to{transform:scale(1.2) translate3d(-3%,-1.5%,0)}}
+.speed{position:absolute;inset:0;pointer-events:none;transition:opacity 1s;background:
+ linear-gradient(90deg,transparent,rgba(255,200,150,.7),transparent) 0 62%/420px 2px repeat-x,
+ linear-gradient(90deg,transparent,rgba(255,255,255,.5),transparent) 0 70%/300px 1px repeat-x,
+ linear-gradient(90deg,transparent,rgba(255,107,0,.7),transparent) 0 78%/520px 2px repeat-x,
+ linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent) 0 86%/260px 1px repeat-x;animation:spd 1.6s linear infinite}
+@keyframes spd{to{background-position:-420px 62%,-300px 70%,-520px 78%,-260px 86%}}
+.ts{text-shadow:0 2px 18px rgba(0,0,0,.75),0 1px 2px rgba(0,0,0,.6)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="noise"></div>
+
+<header class="fixed top-0 inset-x-0 z-50 border-b border-white/10 bg-[#0b0d10]/70 backdrop-blur-xl">
+ <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
+  <a href="#top"><div class="fu text-sm sm:text-base">Ремонт у Альбертыча</div><div class="mono text-[10px] text-spark tracking-widest mt-1">МИНУСИНСК // ЛИТЕЙНАЯ, 1</div></a>
+  <div class="flex items-center gap-4">
+   <span class="hidden md:flex items-center gap-2 mono text-xs text-zinc-400"><i class="sdot w-2.5 h-2.5 rounded-full bg-green-500 pulse"></i><span class="stxt">Сейчас работаем</span></span>
+   <a href="tel:+79504078670" class="hidden sm:block mono text-sm hover:text-spark">+7 950 407-86-70</a>
+   <a href="#estimate" class="btn b-sp !py-3 !px-4">Оценить</a>
+  </div>
+ </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="relative pt-28 pb-14 sm:pt-36 min-h-[100svh] flex items-end overflow-hidden">
+ <div class="absolute inset-0 bg-[#090A0C] overflow-hidden">
+  <img id="heroImg" class="kb absolute inset-0 w-full h-full object-cover" alt="" src="https://assets.mixkit.co/videos/35540/35540-thumb-720-0.jpg" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1800&q=70'}else this.remove()">
+  <div class="speed"></div>
+  <video id="heroVid" class="absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000" autoplay muted loop playsinline preload="auto" poster="https://assets.mixkit.co/videos/35540/35540-thumb-720-0.jpg" aria-hidden="true">
+   <source src="https://assets.mixkit.co/videos/35540/35540-1080.mp4" type="video/mp4"><source src="https://assets.mixkit.co/videos/35540/35540-720.mp4" type="video/mp4"><source src="https://assets.mixkit.co/videos/35540/35540-360.mp4" type="video/mp4">
+  </video>
+ </div>
+ <div class="absolute inset-0" style="background:linear-gradient(to top,#090A0C 5%,rgba(9,10,12,.4) 60%,rgba(9,10,12,.7) 100%)"></div>
+ <div class="absolute inset-0 pointer-events-none" style="background:radial-gradient(ellipse at 50% 42%,transparent 38%,rgba(9,10,12,.7) 100%)"></div>
+ <div class="relative max-w-7xl mx-auto px-4 w-full">
+  <p class="ts mono text-xs text-[#FF6B00] tracking-[.25em] mb-5">N 53.7° // E 91.7° // ЕЖЕДНЕВНО 09:00–21:00</p>
+  <h1 class="fu text-[2.1rem] leading-[1.05] sm:text-6xl lg:text-[5.4rem] max-w-5xl" style="color:#FFFFFF;text-shadow:0 2px 28px rgba(0,0,0,.6),0 1px 3px rgba(0,0,0,.7)">Вернём твоей тачке <span style="color:#FF6B00">заводской</span> вид и боевой ход</h1>
+  <p class="ts mt-6 max-w-xl text-lg text-zinc-100">Кузов, покраска в камере, сварка, моторы. Скинь фото повреждения в VK — Дмитрий назовёт цену и срок без «приезжайте, посмотрим».</p>
+  <div class="mt-8 flex flex-col sm:flex-row gap-3">
+   <a href="#estimate" class="btn b-sp">Оценить ремонт по фото в VK</a><a href="#works" class="btn b-gl">Посмотреть работы</a>
+  </div>
+  <div class="glass mt-10 rounded-2xl p-5 max-w-xl flex gap-4"><div class="mono text-3xl text-spark leading-none">1:1</div><p class="text-sm text-zinc-300"><b class="text-white">Напрямую с мастером Дмитрием.</b> Без накруток автосалонов и менеджеров. Кто принял машину — тот и делает.</p></div>
+ </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="border-y border-white/10 bg-spark text-[#0b0d10] -rotate-1 scale-[1.03] overflow-hidden py-3 shadow-[0_0_60px_rgba(255,85,0,.35)]">
+ <div class="marq fu text-sm sm:text-base font-bold" id="mq"></div>
+</div>
+
+<!-- SERVICES -->
+<section id="services" class="max-w-7xl mx-auto px-4 pt-24 pb-14">
+ <div class="flex flex-wrap items-end justify-between gap-4 rv"><h2 class="fu text-3xl sm:text-5xl">В мастерской</h2><p class="mono text-xs text-zinc-400 max-w-xs">Жми «Записаться» — услуга сама попадёт в заявку ниже.</p></div>
+ <div class="mt-8 grid md:grid-cols-2 gap-4" id="cards"></div>
+</section>
+
+<!-- 3D VIEWER -->
+<section id="viewer" class="max-w-7xl mx-auto px-4 pt-24 pb-6">
+ <div class="flex flex-wrap items-end justify-between gap-4 rv"><h2 class="fu text-3xl sm:text-5xl">Интерактивная диагностика зон</h2><p class="mono text-xs text-zinc-400 max-w-sm">Крути машину, зумь, жми на метки — камера подлетит к узлу ремонта. На телефоне вращай горизонтальным свайпом.</p></div>
+ <div class="glass rounded-3xl mt-8 rv">
+  <div id="v3" class="relative h-[460px] sm:h-[640px] bg-[#0c0f13]">
+   <canvas id="cv" class="absolute inset-0 w-full h-full block outline-none" tabindex="0" aria-label="3D-модель автомобиля"></canvas>
+   <div id="ld" class="absolute inset-0 grid place-items-center mono text-xs text-zinc-400 pointer-events-none">ЗАГРУЗКА 3D-СЦЕНЫ…</div>
+   <div id="fb" class="hidden absolute inset-0 grid place-items-center text-center p-6">
+    <div><svg viewBox="0 0 400 140" class="w-full max-w-md mx-auto" fill="none" stroke="#FF5500" stroke-width="2"><path d="M20 100c10-30 40-42 80-46l50-26h110l50 28c40 6 60 18 70 44v14H20z" fill="rgba(255,85,0,.08)"/><circle cx="100" cy="112" r="22" fill="#0b0d10"/><circle cx="310" cy="112" r="22" fill="#0b0d10"/></svg>
+    <p class="mono text-xs text-zinc-400 mt-4">3D недоступно в этом браузере. Услуги и запись работают как обычно.</p></div></div>
+   <div id="modes" class="absolute left-3 top-3 z-10 flex gap-2 flex-wrap">
+    <button data-m="gloss" class="btn b-sp !py-2.5 !px-3">Глянец / Детейлинг</button>
+    <button data-m="xray" class="btn b-gl !py-2.5 !px-3">Рентген / Сканер</button>
+   </div>
+   <button id="rst" class="btn b-gl !py-2.5 !px-3 absolute right-3 top-3 z-10">Общий вид</button>
+   <div id="lbls"></div>
+   <p class="absolute left-4 bottom-3 mono text-[10px] text-zinc-500 pointer-events-none">ТЯНИ — ВРАЩАТЬ · КОЛЕСО/ЩИПОК — ЗУМ</p>
+  </div>
+  <div class="grid sm:grid-cols-[1fr_auto] gap-4 items-center p-5 sm:p-7 border-t border-white/10">
+   <div><div id="it" class="fu text-lg">Выбери узел на машине</div><p id="id" class="text-zinc-300 text-sm mt-1">Двигатель, кузов, сварка или покраска — нажми метку на модели или кнопку ниже.</p></div>
+   <button id="ib" class="btn b-sp hidden">Записаться на это</button>
+  </div>
+ </div>
+</section>
+
+<!-- WORKS -->
+<section id="works" class="max-w-7xl mx-auto px-4 py-14 grid lg:grid-cols-12 gap-5">
+ <div class="lg:col-span-8 rv">
+  <h2 class="fu text-3xl sm:text-5xl mb-6">Из мастерской</h2>
+  <div id="ba" class="ba glass rounded-3xl relative aspect-[16/10] !overflow-hidden" role="slider" tabindex="0" aria-label="До и после" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+   <div class="ph"><img id="imgA" alt="После" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=75" onerror="this.remove()" style="filter:contrast(1.25) saturate(1.5) brightness(1.05)"></div>
+   <span class="absolute right-4 top-4 mono text-xs bg-spark px-3 py-1.5 rounded-full font-bold">ПОСЛЕ // ПОЛИРОВКА + ЛАК</span>
+   <div id="baB" class="absolute inset-0" style="clip-path:inset(0 50% 0 0)">
+    <div class="ph"><img alt="До" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=75" onerror="this.remove()" style="filter:grayscale(.85) sepia(.5) contrast(.75) brightness(.6) blur(.4px)"></div>
+    <div class="absolute inset-0 opacity-60 mix-blend-multiply" style="background:repeating-linear-gradient(112deg,transparent 0 40px,rgba(60,30,10,.7) 40px 42px,transparent 42px 90px),radial-gradient(circle at 30% 60%,rgba(120,60,20,.7),transparent 30%),radial-gradient(circle at 65% 40%,rgba(80,50,20,.6),transparent 25%)"></div>
+    <span class="absolute left-4 top-4 mono text-xs bg-black/70 border border-white/20 px-3 py-1.5 rounded-full">ДО // ПОТЕРТОСТИ, ЦАРАПИНЫ</span>
+   </div>
+   <div id="baH" class="absolute inset-y-0 w-[3px] bg-white shadow-[0_0_20px_#fff]" style="left:50%"><span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-spark grid place-items-center mono font-bold shadow-xl">◀▶</span></div>
+  </div>
+ </div>
+ <div class="lg:col-span-4 flex flex-col gap-5 rv lg:pt-[4.6rem]">
+  <button id="play" class="glass rounded-3xl text-left flex-1 min-h-[260px] group">
+   <div class="ph"><img alt="" src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=1000&q=70" onerror="this.remove()"></div><div class="mask"></div>
+   <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-20 h-20 rounded-full bg-spark grid place-items-center text-3xl shadow-[0_0_50px_#FF5500] group-hover:scale-110 transition">▶</span>
+   <div class="absolute bottom-0 p-5"><div class="mono text-[11px] text-spark">ВИДЕО // ПРОЦЕСС</div><div class="fu text-lg mt-1">Полировка автомобиля</div></div>
+  </button>
+  <div class="glass rounded-3xl p-5 mono text-xs text-zinc-400 leading-relaxed"><b class="text-white">РЕГЛАМЕНТ:</b><br>осмотр → оценка по фото → ремонт → контроль → выдача. Цену называем до начала работ.</div>
+ </div>
+</section>
+
+<!-- ESTIMATE -->
+<section id="estimate" class="max-w-7xl mx-auto px-4 py-16">
+ <h2 class="fu text-3xl sm:text-5xl rv">Оценка ремонта за 5 минут</h2>
+ <div class="glass rounded-3xl mt-8 grid lg:grid-cols-2 rv">
+  <div class="p-5 sm:p-8 lg:border-r border-white/10">
+   <div class="flex justify-between mono text-[11px] text-zinc-400 mb-4"><span>ПАНЕЛЬ ЗАЯВКИ v1.0</span><span class="text-green-400">● ONLINE</span></div>
+   <p class="mono text-xs text-spark mb-2">[1] ТИП РЕМОНТА</p>
+   <div id="opts" class="grid grid-cols-2 gap-3"></div>
+   <label for="car" class="mono text-xs text-spark mt-6 mb-2 block">[2] МАРКА И МОДЕЛЬ</label>
+   <input id="car" placeholder="Toyota Camry XV50" class="mono w-full bg-black/40 border border-white/15 rounded-xl px-4 py-3.5 outline-none focus:border-spark focus:shadow-[0_0_20px_rgba(255,85,0,.3)]">
+   <p class="mono text-xs text-spark mt-6 mb-2">[3] ТЕКСТ СООБЩЕНИЯ В РЕАЛЬНОМ ВРЕМЕНИ</p>
+   <pre id="prev" class="mono text-xs sm:text-sm bg-black/50 border border-white/10 rounded-xl p-4 whitespace-pre-wrap min-h-[130px] text-zinc-300"></pre>
+   <p id="err" class="text-spark text-sm mt-3 hidden"></p>
+   <button id="send" class="btn b-vk w-full mt-5">Сформировать сообщение и перейти в VK к Дмитрию</button>
+  </div>
+  <div class="p-5 sm:p-8 bg-black/20">
+   <p class="mono text-xs text-spark mb-3">[4] КАК СФОТКАТЬ ДЛЯ ТОЧНОЙ ЦЕНЫ</p>
+   <svg viewBox="0 0 320 420" class="w-full max-w-[300px] mx-auto block" fill="none" stroke="#8b95a5" stroke-width="1.6">
+    <rect x="40" y="20" width="240" height="380" rx="70" stroke-dasharray="3 5" opacity=".35"/>
+    <path d="M100 60c0-20 120-20 120 0l14 80v140l-14 90c0 22-120 22-120 0l-14-90V140z" fill="rgba(255,255,255,.03)"/>
+    <path d="M96 150h128l-10 40H106zM106 280h108l10 40H96z"/><path d="M112 200h96v70h-96z" opacity=".6"/>
+    <rect x="52" y="90" width="26" height="52" rx="8"/><rect x="242" y="90" width="26" height="52" rx="8"/><rect x="52" y="290" width="26" height="52" rx="8"/><rect x="242" y="290" width="26" height="52" rx="8"/>
+    <circle cx="160" cy="210" r="150" stroke="#FF5500" stroke-dasharray="2 6" opacity=".35"/>
+    <g stroke="#FF5500"><circle cx="160" cy="395" r="6" fill="#FF5500"/><circle class="hot" cx="160" cy="395" r="6"/><circle cx="262" cy="120" r="6" fill="#FF5500"/><circle class="hot" cx="262" cy="120" r="6"/></g>
+    <g fill="#F3F4F6" stroke="none" font-family="JetBrains Mono" font-size="11"><text x="170" y="378">① ОБЩИЙ ПЛАН</text><text x="200" y="98">② КРУПНО</text></g>
+   </svg>
+   <ul class="mt-4 space-y-3 text-sm text-zinc-300">
+    <li class="flex gap-3"><b class="mono text-spark">①</b><span><b class="text-white">Общий план.</b> Отойди на 3–4 метра, чтобы влезла вся деталь и соседние элементы.</span></li>
+    <li class="flex gap-3"><b class="mono text-spark">②</b><span><b class="text-white">Крупный план.</b> Само повреждение вплотную, днём и без бликов от вспышки.</span></li>
+   </ul>
+   <p class="mono text-[11px] text-zinc-500 mt-4">Фото прикрепи уже в диалоге VK, после вставки текста.</p>
+  </div>
+ </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="max-w-7xl mx-auto px-4 py-16 grid lg:grid-cols-2 gap-5">
+ <div class="space-y-5">
+  <div class="glass rounded-3xl p-7 rv"><span class="wm">Д</span>
+   <div class="mono text-xs text-spark">МАСТЕР</div><h3 class="fu text-3xl mt-1">Дмитрий</h3>
+   <p class="mt-4 text-zinc-300 max-w-md">Без менеджеров и испорченного телефона — общаетесь напрямую с тем, кто будет делать машину.</p>
+   <a href="https://vk.com/" target="_blank" rel="noopener" class="btn b-vk mt-5">Написать в VK</a></div>
+  <div class="glass rounded-3xl p-7 rv">
+   <div class="mono text-xs text-zinc-400">ТЕЛЕФОН</div>
+   <a href="tel:+79504078670" class="mono text-3xl sm:text-5xl font-bold block mt-1 hover:text-spark transition">+7 950 407-86-70</a>
+   <div class="flex flex-wrap gap-3 mt-5"><button id="cp" class="btn b-gl">Скопировать номер</button><a href="tel:+79504078670" class="btn b-sp">Позвонить</a></div>
+   <div class="mono text-sm mt-6 space-y-1.5 text-zinc-300"><p>▸ ЕЖЕДНЕВНО 09:00 — 21:00</p><p>▸ МИНУСИНСК, УЛ. ЛИТЕЙНАЯ, 1</p></div>
+  </div>
+ </div>
+ <div class="glass rounded-3xl rv flex flex-col">
+  <svg viewBox="0 0 600 440" class="w-full flex-1 min-h-[320px]" preserveAspectRatio="xMidYMid slice">
+   <defs><pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern></defs>
+   <rect width="600" height="440" fill="#0d1218"/><rect width="600" height="440" fill="url(#g)"/>
+   <path d="M-10 90H610M-10 360H610M150-10V450M470-10V450" stroke="#1d2630" stroke-width="14"/>
+   <path d="M-10 280C150 270 260 230 340 200S520 130 610 140" stroke="#2a3441" stroke-width="30" fill="none"/>
+   <path d="M-10 280C150 270 260 230 340 200S520 130 610 140" stroke="#FF5500" stroke-width="2" stroke-dasharray="10 10" fill="none"/>
+   <g fill="#141b23" stroke="#222c38"><rect x="180" y="110" width="100" height="70"/><rect x="190" y="290" width="90" height="55"/><rect x="500" y="200" width="80" height="120"/><rect x="20" y="110" width="110" height="140"/></g>
+   <text x="40" y="318" fill="#7b8696" font-family="JetBrains Mono" font-size="13" letter-spacing="3">УЛ. ЛИТЕЙНАЯ</text>
+   <circle cx="340" cy="200" r="20" fill="#FF5500" opacity=".25"><animate attributeName="r" values="14;48;14" dur="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="2.2s" repeatCount="indefinite"/></circle>
+   <path d="M340 226c-16-20-22-28-22-38a22 22 0 0 1 44 0c0 10-6 18-22 38z" fill="#FF5500"/><circle cx="340" cy="188" r="8" fill="#0b0d10"/>
+   <text x="368" y="176" fill="#fff" font-family="JetBrains Mono" font-size="14" font-weight="700">ЛИТЕЙНАЯ, 1</text>
+  </svg>
+  <div class="p-5"><a class="btn b-sp w-full" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%9C%D0%B8%D0%BD%D1%83%D1%81%D0%B8%D0%BD%D1%81%D0%BA%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9B%D0%B8%D1%82%D0%B5%D0%B9%D0%BD%D0%B0%D1%8F%2C%201&rtt=auto">Построить маршрут в Яндекс.Картах</a></div>
+ </div>
+</section>
+</main>
+
+<footer class="border-t border-white/10 py-10 text-center mono text-xs text-zinc-500"><div class="fu text-base text-white mb-2">Ремонт у Альбертыча</div>Минусинск, ул. Литейная, 1 · 09:00–21:00 · <a href="https://vk.com/" target="_blank" rel="noopener" class="text-vk hover:underline">ВКонтакте</a></footer>
+
+<div id="modal" class="fixed inset-0 z-[80] hidden items-center justify-center bg-black/85 p-4"><div class="glass rounded-2xl p-5 w-full max-w-2xl"><div class="aspect-video grid place-items-center text-center bg-black/60 rounded-xl p-6 mono text-sm text-zinc-400">Здесь будет видео «Полировка автомобиля».<br>Вставь ссылку на ролик в iframe.</div><button id="cm" class="btn b-gl w-full mt-4">Закрыть</button></div></div>
+<div id="toast" class="fixed left-1/2 bottom-6 z-[85] opacity-0 translate-y-24 -translate-x-1/2 transition-all duration-300 bg-white text-black mono text-sm font-bold px-5 py-3 rounded-xl shadow-2xl max-w-[92vw] text-center"></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const IMG={body:'photo-1486262715619-67b85e0b08d3',paint:'photo-1619642751034-765dfdf7c58e',weld:'photo-1504917595217-d4dc5ebe6122',engine:'photo-1530046339160-ce3e530c7d2f'};
+const S=[
+ ['Кузовной ремонт','Осмотр повреждений, мелкий срочный ремонт, восстановление геометрии.','body','КУЗОВ','M6 40c4-14 12-22 24-24h18c6 0 10 4 12 10v14H6zM14 40h44M22 52a5 5 0 1 0 .1 0M50 52a5 5 0 1 0 .1 0'],
+ ['Покраска и полировка','Покраска отдельных элементов в камере, глубокая полировка кузова и фар.','paint','ПОКРАСКА','M8 14h30a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H8zM42 22h10v14H26v10M22 46h8v12h-8zM14 20h18'],
+ ['Сварка','Работы любой сложности: пороги, арки, днище, глушители. Аргон и полуавтомат.','weld','СВАРКА','M8 20h18l8 8v6H14zM34 34l20 20M46 10l2 7M56 18l-6 3M54 30l-7-3'],
+ ['Двигатель','Диагностика по симптомам, осмотр и устранение неисправностей ДВС.','engine','МОТОР','M12 24h8l4-6h16l4 6h8v8h4v14h-4v6H20l-8-8zM26 32h16v12H26z']];
+const OPT=['Кузовной ремонт','Покраска и полировка','Сварка','Двигатель'];
+$('#cards').innerHTML=S.map((s,i)=>`<article class="glass rounded-3xl min-h-[320px] flex flex-col justify-end rv"><div class="ph"><img alt="" loading="lazy" src="https://images.unsplash.com/${IMG[s[2]]}?auto=format&fit=crop&w=1000&q=65" onerror="this.remove()"></div><div class="mask"></div><span class="wm !text-[9rem]">0${i+1}</span><div class="relative p-6 sm:p-8"><div class="mono text-xs text-spark">${s[3]}</div><h3 class="fu text-2xl sm:text-3xl mt-1">${s[0]}</h3><p class="text-zinc-300 mt-2 max-w-md text-sm sm:text-base">${s[1]}</p><button data-pick="${OPT[i]}" class="btn b-sp mt-5">Записаться на это</button></div></article>`).join('');
+$('#opts').innerHTML=S.map((s,i)=>`<button class="opt" data-v="${OPT[i]}"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="${s[4]}"/></svg><b class="fu text-[11px] block mt-2 leading-tight">${s[0]}</b></button>`).join('');
+const mq='КУЗОВНОЙ РЕМОНТ • ПОКРАСКА В КАМЕРЕ • СВАРКА АРГОНОМ И ПОЛУАВТОМАТОМ • ГЛУБОКАЯ ПОЛИРОВКА • ДИАГНОСТИКА ДВС • МИНУСИНСК ЛИТЕЙНАЯ 1 • ';
+$('#mq').innerHTML=`<span class="px-2 whitespace-nowrap">${mq.repeat(3)}</span><span class="px-2 whitespace-nowrap">${mq.repeat(3)}</span>`;
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});$$('.rv').forEach(el=>io.observe(el));
+document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.glass');if(c){const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')}});
+function status(){const h=+new Intl.DateTimeFormat('en-GB',{hour:'numeric',hour12:false,timeZone:'Asia/Krasnoyarsk'}).format(new Date()),o=h>=9&&h<21;$$('.stxt').forEach(n=>n.textContent=o?'Сейчас работаем':'Закрыто · откроемся в 09:00');$$('.sdot').forEach(d=>{d.classList.toggle('bg-green-500',o);d.classList.toggle('pulse',o);d.classList.toggle('bg-zinc-500',!o)})}status();setInterval(status,6e4);
+let tt;function toast(t){const n=$('#toast');n.textContent=t;n.style.opacity=1;n.style.transform='translate(-50%,0)';clearTimeout(tt);tt=setTimeout(()=>{n.style.opacity=0;n.style.transform='translate(-50%,6rem)'},3600)}
+const ba=$('#ba');let dr=false;
+function setBA(p){p=Math.max(0,Math.min(100,p));$('#baB').style.clipPath=`inset(0 ${100-p}% 0 0)`;$('#baH').style.left=p+'%';ba.setAttribute('aria-valuenow',Math.round(p))}
+const mv=e=>{const r=ba.getBoundingClientRect();setBA((e.clientX-r.left)/r.width*100)};
+ba.addEventListener('pointerdown',e=>{dr=true;ba.setPointerCapture(e.pointerId);mv(e)});ba.addEventListener('pointermove',e=>dr&&mv(e));ba.addEventListener('pointerup',()=>dr=false);
+ba.addEventListener('keydown',e=>{const v=+ba.getAttribute('aria-valuenow');if(e.key==='ArrowLeft')setBA(v-5);if(e.key==='ArrowRight')setBA(v+5)});
+const md=$('#modal');$('#play').onclick=()=>{md.classList.remove('hidden');md.classList.add('flex')};
+const cm=()=>{md.classList.add('hidden');md.classList.remove('flex')};$('#cm').onclick=cm;md.onclick=e=>e.target===md&&cm();addEventListener('keydown',e=>e.key==='Escape'&&cm());
+let cat='';
+function msg(){return `Здравствуйте, Дмитрий! Хочу оценить ремонт.\nУслуга: ${cat||'— выберите —'}\nАвто: ${$('#car').value.trim()||'— укажите марку и модель —'}\nФото общего плана и повреждения крупно отправляю следом.`}
+function upd(){$('#prev').textContent=msg()}
+function pick(v){cat=v;$$('.opt').forEach(o=>o.classList.toggle('on',o.dataset.v===v));$('#err').classList.add('hidden');upd()}
+$$('.opt').forEach(o=>o.onclick=()=>pick(o.dataset.v));$('#car').oninput=upd;upd();
+$$('[data-pick]').forEach(b=>b.onclick=()=>{pick(b.dataset.pick);$('#estimate').scrollIntoView();setTimeout(()=>$('#car').focus({preventScroll:true}),600);toast('Выбрано: '+b.dataset.pick)});
+async function copy(t){try{await navigator.clipboard.writeText(t);return true}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(_){}a.remove();return ok}}
+$('#cp').onclick=async()=>toast(await copy('+7 950 407-86-70')?'Номер скопирован':'Номер: +7 950 407-86-70');
+$('#send').onclick=async()=>{const err=$('#err');if(!cat||!$('#car').value.trim()){err.textContent=!cat?'Выбери тип ремонта.':'Напиши марку и модель авто.';err.classList.remove('hidden');return}
+ toast(await copy(msg())?'Текст заявки скопирован! Просто вставьте его в диалог VK':'Не удалось скопировать — скопируй текст из окна предпросмотра');
+ setTimeout(()=>window.open('https://vk.com/','_blank','noopener'),1500)};
+const hv=$('#heroVid');if(hv){const sp=document.querySelector('.speed');
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches){hv.remove()}
+ else{hv.addEventListener('playing',()=>{hv.style.opacity=1;if(sp)sp.style.opacity=0});
+  hv.querySelector('source:last-of-type').addEventListener('error',()=>hv.remove());
+  const pr=hv.play();if(pr&&pr.catch)pr.catch(()=>{})}}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module">
+const $=s=>document.querySelector(s);
+(async()=>{
+const fail=()=>{$('#ld').remove();$('#fb').classList.remove('hidden');$('#modes').classList.add('hidden');$('#rst').classList.add('hidden')};
+let T;try{T=await import('three')}catch(e){return fail()}
+const opt=async p=>{try{return await import(p)}catch(e){console.warn('addon failed',p);return null}};
+const [OC,RE,EC,RP,UB,OP]=await Promise.all(['controls/OrbitControls','environments/RoomEnvironment','postprocessing/EffectComposer','postprocessing/RenderPass','postprocessing/UnrealBloomPass','postprocessing/OutputPass'].map(n=>opt('three/addons/'+n+'.js')));
+const wrap=$('#v3'),cv=$('#cv');let R;
+try{R=new T.WebGLRenderer({canvas:cv,antialias:true});}catch(e){return fail()}
+R.setPixelRatio(Math.min(devicePixelRatio,2));R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1;R.outputColorSpace=T.SRGBColorSpace;
+const scene=new T.Scene();scene.background=new T.Color(0x0c0f13);scene.fog=new T.Fog(0x0c0f13,9,19);
+const cam=new T.PerspectiveCamera(38,1,.1,60);const HOME=[5.6,2.3,5.4],HT=[0,.7,0];cam.position.set(...HOME);
+// environment + lights (lights always, so scene never goes black)
+try{if(RE){const pm=new T.PMREMGenerator(R);scene.environment=pm.fromScene(new RE.RoomEnvironment(),.04).texture;}}catch(e){console.warn('env',e)}
+scene.add(new T.HemisphereLight(0xbcd0ff,0x1a1208,scene.environment?.2:.9));
+const key=new T.DirectionalLight(0xffffff,scene.environment?1.2:2.4);key.position.set(4,6,3);scene.add(key);
+const rim=new T.PointLight(0xff5500,12,12);rim.position.set(-4,1.5,-3);scene.add(rim);
+// materials
+const M=(o)=>new T.MeshPhysicalMaterial(o);
+const gloss=M({color:0x14171c,metalness:.92,roughness:.2,clearcoat:1,clearcoatRoughness:.025,envMapIntensity:1.15});
+const glass=M({color:0x05070a,metalness:.1,roughness:.04,clearcoat:1,transparent:true,opacity:.9,envMapIntensity:1.6});
+const blk=M({color:0x0a0a0a,roughness:.6,metalness:.2}),tire=M({color:0x0d0d0d,roughness:.92}),chrome=M({color:0xb8c0cc,metalness:1,roughness:.2}),steel=M({color:0x8a919c,metalness:1,roughness:.35});
+const cal=M({color:0xff5500,metalness:.3,roughness:.4,emissive:0xff3300,emissiveIntensity:.25});
+const em=(c,i)=>new T.MeshStandardMaterial({color:0x111111,emissive:c,emissiveIntensity:i,toneMapped:false});
+const xw=new T.MeshBasicMaterial({color:new T.Color(1,.4,0),wireframe:true,transparent:true,opacity:.4});
+const xg=new T.MeshBasicMaterial({color:0x44aaff,transparent:true,opacity:.07,depthWrite:false});
+const car=new T.Group();scene.add(car);const paint=[],glassM=[];
+const add=(g,m,x=0,y=0,z=0,p=null)=>{const o=new T.Mesh(g,m);o.position.set(x,y,z);car.add(o);if(m===gloss)paint.push(o);if(m===glass)glassM.push(o);return o};
+const ex=(sh,d,b)=>{const g=new T.ExtrudeGeometry(sh,{depth:d,bevelEnabled:true,bevelThickness:b,bevelSize:b*.8,bevelSegments:6,curveSegments:24});g.translate(0,0,-d/2);return g};
+// body: streamlined graphite fastback coupe
+const V=(x,y)=>new T.Vector2(x,y);
+const s=new T.Shape();s.moveTo(-2.12,.3);s.lineTo(2.08,.3);s.bezierCurveTo(2.3,.3,2.34,.5,2.26,.62);s.bezierCurveTo(2.0,.74,1.5,.8,.95,.92);s.lineTo(-.9,.95);s.bezierCurveTo(-1.5,.97,-2.0,.94,-2.2,.82);s.bezierCurveTo(-2.3,.7,-2.27,.45,-2.12,.3);
+add(ex(s,1.62,.12),gloss);
+// neon contour on the flat side panels
+const op=s.getPoints(80).map(q=>new T.Vector3(q.x,q.y,0)),nm=new T.LineBasicMaterial({color:0xff6a1f,transparent:true,opacity:.6});
+const neon=[-1,1].map(z=>{const l=new T.LineLoop(new T.BufferGeometry().setFromPoints(op),nm);l.position.z=z*.94;car.add(l);return l});
+// glasshouse (fastback) + roof panel
+const A=new T.CubicBezierCurve(V(.95,.93),V(.62,1.1),V(.3,1.36),V(-.1,1.45)),B=new T.CubicBezierCurve(V(-.1,1.45),V(-.7,1.52),V(-1.3,1.2),V(-1.85,.93));
+const pts=[...A.getPoints(18),...B.getPoints(26).slice(1)];
+const cs=new T.Shape();cs.moveTo(pts[0].x,pts[0].y);pts.slice(1).forEach(q=>cs.lineTo(q.x,q.y));cs.closePath();add(ex(cs,1.34,.05),glass);
+const rp=pts.filter(q=>q.x<.3&&q.x>-1.4&&q.y>1.0),rs=new T.Shape();rs.moveTo(rp[0].x,rp[0].y+.01);rp.slice(1).forEach(q=>rs.lineTo(q.x,q.y+.01));[...rp].reverse().forEach(q=>rs.lineTo(q.x,q.y-.06));rs.closePath();add(ex(rs,1.1,.05),gloss);
+for(const z of[-1,1]){
+ add(new T.BoxGeometry(.2,.09,.2),gloss,.55,1.05,z*.82);
+ add(new T.BoxGeometry(2.4,.08,.03),blk,0,.33,z*.94);
+ add(new T.BoxGeometry(2.3,.016,.012),em(0xff5500,1.4),0,.4,z*.945);
+ add(new T.BoxGeometry(.012,.5,.02),blk,.25,.66,z*.94);add(new T.BoxGeometry(.012,.5,.02),blk,-.95,.66,z*.94);
+ add(new T.BoxGeometry(.14,.07,.6),blk,2.3,.72,z*.56);
+ add(new T.BoxGeometry(.04,.025,.52),em(0xdff0ff,2.2),2.355,.73,z*.56);
+ add(new T.SphereGeometry(.09,16,12),glass,2.33,.69,z*.7).scale.set(.5,.6,1.5);
+ add(new T.BoxGeometry(.04,.035,.5),em(0xff1a1a,1.8),-2.37,.8,z*.55);
+ add(new T.CylinderGeometry(.055,.055,.3,16),chrome,-2.38,.34,z*.5).rotation.z=Math.PI/2;
+ add(new T.BoxGeometry(.05,.1,.05),gloss,-2.1,.99,z*.5);
+ for(const x of[-1.35,1.35]){add(new T.CylinderGeometry(.48,.48,.08,32),blk,x,.38,z*.95).rotation.x=Math.PI/2}
+}
+add(new T.BoxGeometry(.06,.2,1.0),blk,2.37,.52,0);for(let i=0;i<4;i++)add(new T.BoxGeometry(.07,.012,1.0),chrome,2.38,.45+i*.05,0);
+add(new T.BoxGeometry(.3,.05,1.6),blk,2.3,.24,0);
+add(new T.BoxGeometry(.35,.03,1.5),gloss,-2.1,1.07,0).rotation.z=.06;
+// wheels
+function wheel(side){const g=new T.Group(),R0=Math.PI/2;
+ const m=(geo,mt,x=0,y=0,z=0)=>{const o=new T.Mesh(geo,mt);o.position.set(x,y,z);g.add(o);return o};
+ m(new T.CylinderGeometry(.4,.4,.3,40),tire).rotation.x=R0;m(new T.CylinderGeometry(.29,.29,.31,40),chrome).rotation.x=R0;m(new T.CylinderGeometry(.25,.25,.2,32),blk).rotation.x=R0;
+ for(let i=0;i<10;i++){const a=i/10*Math.PI*2;const sp=m(new T.BoxGeometry(.06,.25,.04),steel,Math.cos(a)*.15,Math.sin(a)*.15,.16);sp.rotation.z=a-R0}
+ m(new T.CylinderGeometry(.06,.06,.06,16),chrome,0,0,.17).rotation.x=R0;
+ m(new T.CylinderGeometry(.22,.22,.03,32),steel,0,0,.0).rotation.x=R0;m(new T.BoxGeometry(.16,.1,.08),cal,.14,.15,.04);
+ if(side<0)g.rotation.y=Math.PI;return g}
+for(const x of[-1.35,1.35])for(const z of[-1,1]){const w=wheel(z);w.position.set(x,.38,z*.86);car.add(w)}
+// ground
+const gr=new T.Mesh(new T.CircleGeometry(7,64),new T.MeshStandardMaterial({color:0x0e1116,roughness:.35,metalness:.6}));gr.rotation.x=-Math.PI/2;scene.add(gr);
+const grid=new T.GridHelper(14,28,0xff5500,0x232b36);grid.position.y=.004;grid.material.transparent=true;grid.material.opacity=.22;scene.add(grid);
+const ring=new T.Mesh(new T.TorusGeometry(3.4,.012,8,128),em(0xff5500,1.2));ring.rotation.x=Math.PI/2;ring.position.y=.01;scene.add(ring);
+// hotspots + 3D nodes
+const H=[{t:'Двигатель',p:[1.6,.98,0],c:[3.9,1.9,2.8],g:[1.2,.8,0],d:'Диагностика по симптомам, осмотр и устранение неисправностей.',v:'Двигатель'},
+{t:'Кузов',p:[.1,.8,.97],c:[.8,1.3,4.8],g:[0,.8,.5],d:'Осмотр повреждений, мелкий срочный ремонт, восстановление геометрии.',v:'Кузовной ремонт'},
+{t:'Сварка',p:[-1.0,.32,.98],c:[-2.2,.5,4],g:[-1,.4,.5],d:'Пороги, арки, днище, глушители — аргоном и полуавтоматом.',v:'Сварка'},
+{t:'Покраска',p:[-1.9,1.0,0],c:[-5.2,2.3,2.2],g:[-1.5,.9,0],d:'Покраска элементов в камере, глубокая полировка кузова и фар.',v:'Покраска и полировка'}];
+const nodes=new T.Group();nodes.visible=false;scene.add(nodes);
+const L=$('#lbls');
+H.forEach((h,i)=>{const n=new T.Mesh(new T.SphereGeometry(.09,16,16),em(0xff5500,2.4));n.position.set(...h.p);nodes.add(n);h.n=n;
+ const b=document.createElement('button');b.className='absolute left-0 top-0 z-10 mono text-[11px] font-bold px-3 py-1.5 rounded-full border border-spark/70 bg-black/60 backdrop-blur text-white hover:bg-spark transition whitespace-nowrap';b.textContent=h.t;b.onclick=()=>go(h);L.appendChild(b);h.b=b});
+const sp=[];for(let i=0;i<72;i++){const q=i/72*Math.PI*2;sp.push(new T.Vector3(0,.82+Math.sin(q)*.62,Math.cos(q)*1.02))}
+const scan=new T.LineLoop(new T.BufferGeometry().setFromPoints(sp),new T.LineBasicMaterial({color:0xff7a2a,transparent:true,opacity:.75}));scan.visible=false;scene.add(scan);
+// controls (fallback: manual drag)
+const tgt=new T.Vector3(...HT);let ctl=null;
+try{if(OC){ctl=new OC.OrbitControls(cam,cv);ctl.enableDamping=true;ctl.dampingFactor=.06;ctl.minDistance=3;ctl.maxDistance=11;ctl.maxPolarAngle=Math.PI/2-.03;ctl.target.copy(tgt);ctl.autoRotate=true;ctl.autoRotateSpeed=.7;ctl.addEventListener('start',()=>ctl.autoRotate=false);cv.style.touchAction='pan-y'}}catch(e){ctl=null}
+const T0=ctl?ctl.target:tgt;
+if(!ctl){let d=false,lx=0;cv.addEventListener('pointerdown',e=>{d=true;lx=e.clientX;cv.setPointerCapture(e.pointerId)});cv.addEventListener('pointerup',()=>d=false);cv.addEventListener('pointermove',e=>{if(d){car.rotation.y+=(e.clientX-lx)*.01;lx=e.clientX}});cv.style.touchAction='pan-y'}
+function fly(c,g){if(ctl)ctl.autoRotate=false;if(window.gsap){gsap.to(cam.position,{x:c[0],y:c[1],z:c[2],duration:1.6,ease:'power3.inOut'});gsap.to(T0,{x:g[0],y:g[1],z:g[2],duration:1.6,ease:'power3.inOut'})}else{cam.position.set(...c);T0.set(...g)}}
+function go(h){fly(h.c,h.g);$('#it').textContent=h.t;$('#id').textContent=h.d;const b=$('#ib');b.classList.remove('hidden');b.onclick=()=>document.querySelector(`[data-pick="${h.v}"]`)?.click()}
+$('#rst').onclick=()=>fly(HOME,HT);
+// modes
+let mode='gloss';
+function setMode(m){mode=m;const x=m==='xray';paint.forEach(o=>o.material=x?xw:gloss);glassM.forEach(o=>o.material=x?xg:glass);nodes.visible=x;scan.visible=x;neon.forEach(l=>l.visible=!x);grid.material.opacity=x?.4:.22;if(bloom)bloom.strength=x?.5:.35;
+ document.querySelectorAll('#modes button').forEach(b=>{const on=b.dataset.m===m;b.classList.toggle('b-sp',on);b.classList.toggle('b-gl',!on)})}
+document.querySelectorAll('#modes button').forEach(b=>b.onclick=()=>setMode(b.dataset.m));
+// composer with fallback
+let comp=null,bloom=null;
+try{if(EC&&RP&&UB){comp=new EC.EffectComposer(R);comp.addPass(new RP.RenderPass(scene,cam));bloom=new UB.UnrealBloomPass(new T.Vector2(512,512),.35,.4,.85);comp.addPass(bloom);if(OP)comp.addPass(new OP.OutputPass())}}catch(e){console.warn('composer',e);comp=null}
+function size(){const w=wrap.clientWidth,h=wrap.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();if(comp){comp.setSize(w,h);comp.setPixelRatio(Math.min(devicePixelRatio,2))}}
+new ResizeObserver(size).observe(wrap);size();
+let on=true;new IntersectionObserver(e=>on=e[0].isIntersecting).observe(wrap);
+const clock=new T.Clock(),v=new T.Vector3();let first=true;
+function frame(){requestAnimationFrame(frame);if(!on)return;const t=clock.getElapsedTime();
+ if(ctl)ctl.update();else cam.lookAt(T0);
+ scan.position.x=Math.sin(t*.9)*2.3;rim.intensity=10+Math.sin(t*2)*2;nodes.children.forEach((n,i)=>n.scale.setScalar(1+.35*Math.sin(t*3+i)));
+ const w=wrap.clientWidth,h=wrap.clientHeight;
+ H.forEach(o=>{v.set(...o.p).project(cam);const hid=v.z>1;o.b.style.opacity=hid?0:1;o.b.style.pointerEvents=hid?'none':'auto';o.b.style.transform=`translate(${(v.x*.5+.5)*w}px,${(-v.y*.5+.5)*h}px) translate(-50%,-50%)`});
+ try{comp?comp.render():R.render(scene,cam)}catch(e){comp=null;R.render(scene,cam)}
+ if(first){first=false;$('#ld')?.remove()}}
+setMode('gloss');frame();
+})().catch(e=>{console.error(e);$('#ld')?.remove();$('#fb').classList.remove('hidden')});
+</script>
+</body>
+</html>
